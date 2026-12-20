@@ -27,3 +27,4 @@ test-results/
 # OS
 .DS_Store
 Thumbs.db
+screenshots/*.mp4
